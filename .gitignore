@@ -1,5 +1,10 @@
+.venv/
 __pycache__/
 *.pyc
 quarantine/
 *.jsonl
 pulse.txt
+parts_ledger.db*
+buckets/
+storage/
+telemetry/
